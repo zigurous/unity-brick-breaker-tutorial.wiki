@@ -13,7 +13,7 @@
 
 ### The ball gradually slows down over time
 
-Any physics object with drag will naturally slow down over time, even if it does not collide with anything. Make sure the ball's `Rigidbody2D` component has the "Linear Drag" and "Angular Drag" set to 0. If this still does not solve your problem, see the next question below.
+Any physics object with drag will naturally slow down over time, even if it does not collide with anything. Make sure the ball's `Rigidbody2D` component has the "Linear Drag" and "Angular Drag" set to 0. This will prevent it from slowing down due to drag. If this still does not solve your problem, see the next question below.
 
 ---
 
