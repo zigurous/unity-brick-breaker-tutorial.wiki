@@ -19,7 +19,7 @@ Any physics object with drag will naturally slow down over time, even if it does
 
 ### The ball slows down after colliding with something
 
-Make sure you have added a `PhysicsMaterial2D` to the ball's rigidbody with the "Friction" set to 0 and the "Bounciness" set to 1. Even with this, though, the problem can still occur if the ball hits an object in a weird way, usually in the corners. Ideally this shouldn't happen with those settings on the physics material, but sometimes we are at the mercy of the physics simulation, and it does not always work exactly how we want.
+Make sure you have added a `PhysicsMaterial2D` to the ball's rigidbody with the "Friction" set to 0 and the "Bounciness" set to 1. However, this doesn't fully fix the problem. If the ball hits an object in a weird way, usually in the corners, then it can still slow down due to weird physics interactions. Ideally this shouldn't happen with those settings on the physics material, but sometimes we are at the mercy of the physics simulation, and it does not always work exactly how we want.
 
 That said, there is still a solution. We just need to add a little bit of code to our `Ball.cs` script.
 
